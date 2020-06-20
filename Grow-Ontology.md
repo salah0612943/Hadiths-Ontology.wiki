@@ -1,18 +1,18 @@
 **I.Hadiths Ontology Growing:**
 We collected some sources from Hadiths, where we need to grow ontology and showed how to be presented. We can take the whole Hadith(single Hadith), present it as one or more instance statements, build the scheme, take part in Hadith (single Hadith), build one statement or more, and build the related scheme if possible. We will use the first part of this chapter. The first part is Hadiths ontology growing, where it collects some relevant Hadiths mentioned by Prophet about the epidemics.
 
-1-``Usamah bin Zaid (May Allah be pleased with him) said: The Prophet (PBUH) said, "If you get wind of the outbreak of plague in a land, do not enter it; and if it breaks out in a land in which you are, do not leave it.''[30].As shown in Figure I.1.
+1-``Usamah bin Zaid (May Allah be pleased with him) said: The Prophet (PBUH) said, "If you get wind of the outbreak of plague in a land, do not enter it; and if it breaks out in a land in which you are, do not leave it.''[5].As shown in Figure I.1.
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/2.png)
 
-2- ``Abu Malik Al-Ash`ari (May Allah be pleased with him) reported: The Messenger of Allah (PBUH) said: "Wudu' is half the Iman.''[30].As shown in Figure I.2
+2- ``Abu Malik Al-Ash`ari (May Allah be pleased with him) reported: The Messenger of Allah (PBUH) said: "Wudu' is half the Iman.''[5].As shown in Figure I.2
 
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/3.png)
 
-3-``Usamah ibn Sharik: I came to the Prophet (PBUH )and his Companions were sitting as if they had birds on their heads. I saluted and sat down. The desert Arabs then came from here and there. They asked: Messenger of Allah, should we make use of medical treatment? He replied: Make use of medical treatment, for Allah has not made a disease without appointing a remedy for it, with the exception of one disease, namely old age''[30].As shown in Figure I.3
+3-``Usamah ibn Sharik: I came to the Prophet (PBUH )and his Companions were sitting as if they had birds on their heads. I saluted and sat down. The desert Arabs then came from here and there. They asked: Messenger of Allah, should we make use of medical treatment? He replied: Make use of medical treatment, for Allah has not made a disease without appointing a remedy for it, with the exception of one disease, namely old age''[5].As shown in Figure I.3
 
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/4.png)
 
-4- ``Salman al-Farsi: I read in the Torah that the blessing of food consists in ablution before it. So I mentioned it to the Prophet (PBUH). He said: The blessing of food consists in ablution before it and ablution after it''[30]. As shown in Figure I.4
+4- ``Salman al-Farsi: I read in the Torah that the blessing of food consists in ablution before it. So I mentioned it to the Prophet (PBUH). He said: The blessing of food consists in ablution before it and ablution after it''[5]. As shown in Figure I.4
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/5.png)
 
 II.**Hadiths Ontology Growing with Other Sources:**
