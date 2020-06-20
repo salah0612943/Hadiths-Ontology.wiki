@@ -1,6 +1,0 @@
-Conclusion:
-Since there was no Arabic Language significant presence on the Web because it was a very complicated language, unfortunately, the Arabic Language had not excellent support from governments, scientific groups, and businesses. Therefore, we tried to increase the content of Arabic Language to support the Arabic Semantic Web as achieved with other important languages such as  English and Chinese. We built Arabic ontologies to realize the Semantic Web vision. The goal was to create a robust Arabic ontology that represents the concepts from a large and significant subset of Arabic.
-
-This work provided a way to increase Arabic content and knowledge on the Web that will benefit both Arabic and non-Arabic speakers, where there are two versions of Hadiths ontology (Arabic and English).  This pathway converts traditional Arabic books to ontology by extracted the concepts, and relationships between them. 
-
-We found the relationships between words to determine the type of synonyms and antonyms, which is considered to be the beginning of the Hadiths WordNet(HWN).  We created Hadiths ontology  to find the relationships between concepts where this dissertation provides an essential model of an Arabic ontology. We found the relationship between concepts from Hadiths and other sources.  
