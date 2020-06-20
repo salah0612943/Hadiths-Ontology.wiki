@@ -10,14 +10,14 @@ This step includes selecting the noun works to represent the classes and those n
 This step is the essential step in which relationships build between extract concepts. This allows the use of patterns, such as Noun – verb – Noun, Noun(noun) – verb – Noun, etc.  
 
 There are many Hadiths talk and handle all aspects of our life. For example, Health, Social, Purification, Malpractices in commerce, etc. 
-As shown in Figure 1, Hadiths on the health side are many where the Prophet tells us about it, e.g., what happened today in the world, we mean here the COVID-19 crisis, the ensuing concern for humans health as decisions were issued of quarantine and curfew. So, Prophet Mohamed tells us about these diseases and quarantine.
+As shown in Figure I.1, Hadiths on the health side are many where the Prophet tells us about it, e.g., what happened today in the world, we mean here the COVID-19 crisis, the ensuing concern for humans health as decisions were issued of quarantine and curfew. So, Prophet Mohamed tells us about these diseases and quarantine.
 
-For example The Hadith is ``Usamah bin Zaid (May Allah be pleased with him) said: The Prophet said, "If you get wind of the outbreak of plague in a land, do not enter it; and if it breaks out in a land in which you are, do not leave it.''[30] Figure I.1
+For example The Hadith is ``Usamah bin Zaid (May Allah be pleased with him) said: The Prophet said, "If you get wind of the outbreak of plague in a land, do not enter it; and if it breaks out in a land in which you are, do not leave it.''[30] 
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/Plague2.png)
 
 Hadiths explain the Prohibition of Malpractices in Commerce and how to protect and cover you from fraud in trade. Hadiths are describing how to deal with selling and dealing in the markets and when to sell.  So we can  in this time greed and greed of traders and cheating to us. Also, Hadiths explain to us about avoiding selling on selling a brother or a friend because it is harmful to him. As shown in FigureI.2.
 
-For example The Hadith is ``Ibn `Umar (May Allah be pleased with them) said: The Messenger of Allah (PBUH) said, "Do not meet the merchandise till they arrive in the market''. [30].Figure 2
+For example The Hadith is ``Ibn `Umar (May Allah be pleased with them) said: The Messenger of Allah (PBUH) said, "Do not meet the merchandise till they arrive in the market''. [30].
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/Market.png)
 
 II.Searching and Output:
