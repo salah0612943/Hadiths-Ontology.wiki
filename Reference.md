@@ -11,4 +11,4 @@ Reference:
 
 [4] Albalooshi, N., Mohamed, N., and Al-Jaroodi, J.\textit { The challenges of Arabic language use on the Internet}. . 6th International Conference for Internet Technology and Secured Transactions. (2011).
 
-[30] Al-Nawawi, M. \textit { Riyadh As-Saliheen}.
+[5] Al-Nawawi, M. \textit { Riyadh As-Saliheen}.
