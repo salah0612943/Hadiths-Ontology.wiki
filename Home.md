@@ -43,3 +43,12 @@ Hadiths explain the Prohibition of Malpractices in Commerce and how to protect a
 For example The Hadith is ``Ibn `Umar (May Allah be pleased with them) said: The Messenger of Allah (PBUH) said, "Do not meet the merchandise till they arrive in the market''. [30].
 ![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/Market.png)
 Figure 2
+VII.Searching and Output:
+We process Hadiths, and then we use them to grow our ontology. Thus, we chose the book (Riyadh As-Saliheen) because it covers all aspects of life. This process can be done with any other Hadith book. We create our ontology manually from text.
+To search in the Chapters (Topic) to get AlRawai (Person who narrator Hadith) and Hadiths. As shown in Figure 3, and Figure 4. In Figure 5 show the relationships between concepts in one Hadith.
+![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/calumny1.png)
+Figure 3
+![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/calumny2.png)
+Figure 4
+![](https://github.com/salah0612943/Hadiths-Ontology/blob/master/Realationship.png)
+Figure 5
